@@ -1,0 +1,23 @@
+{
+  "name": {
+    "message": "PiP-Button"
+  },
+  "toggle": {
+    "message": "Перемкнути PiP"
+  },
+  "description": {
+    "message": "Нативний режим картинка в картинці для відео"
+  },
+  "noVideo": {
+    "message": "Відео не знайдено"
+  },
+  "failed": {
+    "message": "Нативний PiP недоступний"
+  },
+  "restricted": {
+    "message": "Системна сторінка браузера"
+  },
+  "classic": {
+    "message": "Класичний режим PiP"
+  }
+}

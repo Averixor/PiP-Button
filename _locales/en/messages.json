@@ -1,0 +1,23 @@
+{
+  "name": {
+    "message": "PiP-Button"
+  },
+  "toggle": {
+    "message": "Toggle Picture-in-Picture"
+  },
+  "description": {
+    "message": "Native Picture-in-Picture for web video"
+  },
+  "noVideo": {
+    "message": "No playable video found"
+  },
+  "failed": {
+    "message": "Native PiP unavailable"
+  },
+  "restricted": {
+    "message": "Restricted browser page"
+  },
+  "classic": {
+    "message": "Classic Picture-in-Picture"
+  }
+}
